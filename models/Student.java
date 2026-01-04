@@ -13,9 +13,6 @@ public class Student extends Person {
     public double getGpa() {
         return gpa;
     }
-    public void setGpa(double gpa) {
-        this.gpa = gpa;
-    }
     @Override
     public double getPaymentAmount() {
         if (gpa > 2.67) {

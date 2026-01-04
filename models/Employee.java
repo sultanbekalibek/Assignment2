@@ -17,12 +17,6 @@ public class Employee extends Person {
     public double getSalary() {
         return salary;
     }
-    public void setPosition(String position) {
-        this.position = position;
-    }
-    public void setSalary(double salary) {
-        this.salary = salary;
-    }
     @Override
     public double getPaymentAmount() {
         return salary;
